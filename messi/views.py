@@ -98,3 +98,4 @@ def update_product(request):
     if not success:
         return JsonResponse({'error': 'Product not found'}, status=404)
     return JsonResponse({'message': 'Product updated successfully'})
+#check
